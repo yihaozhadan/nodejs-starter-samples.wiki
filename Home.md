@@ -9,7 +9,7 @@
 * Run a command
 
 [1]: https://github.com/yihaozhadan/NodeJS-starter-samples/wiki/HTTP-GET "HTTP GET demo"
-[2]: ./http_post.md "HTTP POST demo"
+[2]: https://github.com/yihaozhadan/NodeJS-starter-samples/wiki/HTTP-POST "HTTP POST demo"
 [3]: ./json.md "JSON demo"
 [4]: ./asynchronous.md "Asynchronous Call demo"
 [6]: ./cookies.md "Cookies demo"
