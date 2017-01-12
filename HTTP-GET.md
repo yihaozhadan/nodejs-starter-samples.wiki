@@ -1,4 +1,3 @@
-# HTTP GET demo
 One number plus another and get sum through GET parameters. The source code is [plus.jade](https://github.com/yihaozhadan/NodeJS-starter-samples/blob/master/views/plus.jade).
 
 
