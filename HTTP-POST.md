@@ -1,4 +1,3 @@
-# HTTP POST demo
 A number minus another number through POST method. The source code is [minus.jade](https://github.com/yihaozhadan/NodeJS-starter-samples/blob/master/views/minus.jade).
 
 `Console.log` is a good method to debug, but you should be careful. Don't let `Console.log` be the bug. For example, 
