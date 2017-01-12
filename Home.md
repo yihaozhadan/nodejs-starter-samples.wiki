@@ -8,8 +8,8 @@
 * [Cookies][6]
 * Run a command
 
-[1]: https://github.com/yihaozhadan/NodeJS-starter-samples/wiki/HTTP-GET "HTTP GET demo"
-[2]: https://github.com/yihaozhadan/NodeJS-starter-samples/wiki/HTTP-POST "HTTP POST demo"
-[3]: ./json.md "JSON demo"
+[1]: ./HTTP-GET "HTTP GET demo"
+[2]: ./HTTP-POST "HTTP POST demo"
+[3]: ./Send-and-Receive-JSON "JSON demo"
 [4]: ./asynchronous.md "Asynchronous Call demo"
 [6]: ./cookies.md "Cookies demo"
