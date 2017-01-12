@@ -1,4 +1,4 @@
-Demo various HTTP cookies. The source code is [cookies.jade](../views/cookies.jade).
+Demo various HTTP cookies. The source code is [cookies.jade](https://github.com/yihaozhadan/NodeJS-starter-samples/blob/master/views/cookies.jade).
 
 Session cookies.
 Permanent cookies.
