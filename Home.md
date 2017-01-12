@@ -12,4 +12,4 @@
 [2]: ./HTTP-POST "HTTP POST demo"
 [3]: ./Send-and-Receive-JSON "JSON demo"
 [4]: ./Asynchronous-Call "Asynchronous Call demo"
-[6]: ./cookies.md "Cookies demo"
+[6]: ./Cookies "Cookies demo"
